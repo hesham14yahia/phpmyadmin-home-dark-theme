@@ -1,0 +1,1669 @@
+// Dark theme overrides for pmahomme
+// ---------------------------------
+
+$dark-bg: #1e1e1e;
+$dark-panel: #252526;
+$dark-elevated: #2d2d30;
+$dark-input: #1b1b1b;
+$dark-border: #3c3c3c;
+$dark-text: #d4d4d4;
+$dark-text-muted: #9a9a9a;
+$dark-link: #6cb6ff;
+$dark-link-hover: #a3d0ff;
+$dark-header: #333;
+$dark-hover: #2f3a45;
+
+// Bootstrap CSS variables
+:root,
+[data-bs-theme="light"] {
+  --bs-body-bg: #{$dark-bg};
+  --bs-body-color: #{$dark-text};
+  --bs-body-color-rgb: 212, 212, 212;
+  --bs-body-bg-rgb: 30, 30, 30;
+  --bs-emphasis-color: #fff;
+  --bs-emphasis-color-rgb: 255, 255, 255;
+  --bs-secondary-color: rgba(212, 212, 212, 0.75);
+  --bs-secondary-color-rgb: 212, 212, 212;
+  --bs-secondary-bg: #{$dark-panel};
+  --bs-secondary-bg-rgb: 37, 37, 38;
+  --bs-tertiary-color: rgba(212, 212, 212, 0.5);
+  --bs-tertiary-color-rgb: 212, 212, 212;
+  --bs-tertiary-bg: #{$dark-elevated};
+  --bs-tertiary-bg-rgb: 45, 45, 48;
+  --bs-heading-color: #f0f0f0;
+  --bs-link-color: #{$dark-link};
+  --bs-link-color-rgb: 108, 182, 255;
+  --bs-link-hover-color: #{$dark-link-hover};
+  --bs-link-hover-color-rgb: 163, 208, 255;
+  --bs-border-color: #{$dark-border};
+  --bs-border-color-translucent: rgba(255, 255, 255, 0.15);
+  --bs-code-color: #ce9178;
+  --bs-highlight-color: #fff;
+  --bs-highlight-bg: #4a3e00;
+  --bs-primary: #3a6c7e;
+  --bs-primary-rgb: 58, 108, 126;
+  --bs-secondary: #6c757d;
+  --bs-secondary-rgb: 108, 117, 125;
+  --bs-success: #2f7d43;
+  --bs-success-rgb: 47, 125, 67;
+  --bs-info: #1c7c93;
+  --bs-info-rgb: 28, 124, 147;
+  --bs-warning: #b58900;
+  --bs-warning-rgb: 181, 137, 0;
+  --bs-danger: #a0342f;
+  --bs-danger-rgb: 160, 52, 47;
+  --bs-light: #343a40;
+  --bs-light-rgb: 52, 58, 64;
+  --bs-dark: #212529;
+  --bs-dark-rgb: 33, 37, 41;
+  --bs-primary-text-emphasis: #9ecbff;
+  --bs-secondary-text-emphasis: #c5cbd3;
+  --bs-success-text-emphasis: #75d18c;
+  --bs-info-text-emphasis: #6edff6;
+  --bs-warning-text-emphasis: #ffda6a;
+  --bs-danger-text-emphasis: #ea868f;
+  --bs-light-text-emphasis: #f0f0f0;
+  --bs-dark-text-emphasis: #ced4da;
+  --bs-primary-bg-subtle: #1c2b3a;
+  --bs-secondary-bg-subtle: #26292d;
+  --bs-success-bg-subtle: #1a3324;
+  --bs-info-bg-subtle: #12333a;
+  --bs-warning-bg-subtle: #3a2f10;
+  --bs-danger-bg-subtle: #3a1c1f;
+  --bs-light-bg-subtle: #26292d;
+  --bs-dark-bg-subtle: #1a1d20;
+  --bs-primary-border-subtle: #2e4a62;
+  --bs-secondary-border-subtle: #40454b;
+  --bs-success-border-subtle: #2e5c3f;
+  --bs-info-border-subtle: #1f5c69;
+  --bs-warning-border-subtle: #665a1e;
+  --bs-danger-border-subtle: #6b3339;
+  --bs-light-border-subtle: #40454b;
+  --bs-dark-border-subtle: #343a40;
+}
+
+// Base
+html,
+body {
+  background-color: $dark-bg;
+  color: $dark-text;
+}
+
+body {
+  background-image: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #f0f0f0;
+}
+
+h2 {
+  text-shadow: none;
+  color: #e0e0e0;
+}
+
+a {
+  color: $dark-link;
+}
+
+a:hover,
+a:focus {
+  color: $dark-link-hover;
+}
+
+hr {
+  border-color: $dark-border;
+  opacity: 1;
+}
+
+pre,
+code,
+kbd,
+samp {
+  color: #e6e6e6;
+  background-color: $dark-panel;
+}
+
+pre {
+  border-color: $dark-border;
+}
+
+::selection {
+  color: #fff;
+  background-color: #264f78;
+}
+
+legend {
+  color: $dark-text;
+}
+
+.text-muted,
+.small,
+small {
+  color: $dark-text-muted !important;
+}
+
+.bg-secondary {
+  color: #f0f0f0 !important;
+  background-color: #343a40 !important;
+}
+
+.text-bg-light {
+  color: #f0f0f0 !important;
+}
+
+// Tables
+.table {
+  --bs-table-color: #{$dark-text};
+  --bs-table-bg: #1f1f1f;
+  --bs-table-border-color: #3a3a3a;
+  --bs-table-striped-color: #e6e6e6;
+  --bs-table-striped-bg: #262626;
+  --bs-table-active-color: #fff;
+  --bs-table-active-bg: #333;
+  --bs-table-hover-color: #fff;
+  --bs-table-hover-bg: #{$dark-hover};
+  color: var(--bs-table-color);
+  background-color: var(--bs-table-bg);
+  border-color: var(--bs-table-border-color);
+}
+
+.table th,
+.table td {
+  text-shadow: none;
+  border-color: #3a3a3a;
+}
+
+.table thead th {
+  color: #e6e6e6;
+  background-color: #2d2d2d;
+  background-image: none;
+  border-right-color: #3a3a3a;
+}
+
+.table caption {
+  color: #e6e6e6;
+  background-color: $dark-header;
+}
+
+.table-hover tbody tr:hover {
+  background: $dark-hover;
+}
+
+.table-hover > tbody > tr:hover > * {
+  --bs-table-bg-state: #{$dark-hover};
+  color: #fff;
+}
+
+.table-bordered,
+.table-bordered th,
+.table-bordered td {
+  border-color: #3a3a3a;
+}
+
+.table-primary {
+  --bs-table-color: #cfe2ff;
+  --bs-table-bg: #1c2b3a;
+  --bs-table-border-color: #2e4a62;
+  --bs-table-striped-bg: #223246;
+  --bs-table-striped-color: #cfe2ff;
+  --bs-table-active-bg: #283a50;
+  --bs-table-active-color: #fff;
+  --bs-table-hover-bg: #26384d;
+  --bs-table-hover-color: #fff;
+  color: var(--bs-table-color);
+  border-color: var(--bs-table-border-color);
+}
+
+.table-secondary {
+  --bs-table-color: #e2e3e5;
+  --bs-table-bg: #2b2c2f;
+  --bs-table-border-color: #3f4145;
+  --bs-table-striped-bg: #303236;
+  --bs-table-striped-color: #e2e3e5;
+  --bs-table-active-bg: #383a3e;
+  --bs-table-active-color: #fff;
+  --bs-table-hover-bg: #34363a;
+  --bs-table-hover-color: #fff;
+  color: var(--bs-table-color);
+  border-color: var(--bs-table-border-color);
+}
+
+.table-success {
+  --bs-table-color: #d1e7dd;
+  --bs-table-bg: #1a3324;
+  --bs-table-border-color: #2e5c3f;
+  --bs-table-striped-bg: #1f3b2a;
+  --bs-table-striped-color: #d1e7dd;
+  --bs-table-active-bg: #244532;
+  --bs-table-active-color: #fff;
+  --bs-table-hover-bg: #22402e;
+  --bs-table-hover-color: #fff;
+  color: var(--bs-table-color);
+  border-color: var(--bs-table-border-color);
+}
+
+.table-info {
+  --bs-table-color: #cff4fc;
+  --bs-table-bg: #12333a;
+  --bs-table-border-color: #1f5c69;
+  --bs-table-striped-bg: #163b44;
+  --bs-table-striped-color: #cff4fc;
+  --bs-table-active-bg: #1a454f;
+  --bs-table-active-color: #fff;
+  --bs-table-hover-bg: #18404a;
+  --bs-table-hover-color: #fff;
+  color: var(--bs-table-color);
+  border-color: var(--bs-table-border-color);
+}
+
+.table-warning {
+  --bs-table-color: #fff3cd;
+  --bs-table-bg: #3a2f10;
+  --bs-table-border-color: #665a1e;
+  --bs-table-striped-bg: #443716;
+  --bs-table-striped-color: #fff3cd;
+  --bs-table-active-bg: #4e3f1b;
+  --bs-table-active-color: #fff;
+  --bs-table-hover-bg: #493b18;
+  --bs-table-hover-color: #fff;
+  color: var(--bs-table-color);
+  border-color: var(--bs-table-border-color);
+}
+
+.table-danger {
+  --bs-table-color: #f8d7da;
+  --bs-table-bg: #3a1c1f;
+  --bs-table-border-color: #6b3339;
+  --bs-table-striped-bg: #442225;
+  --bs-table-striped-color: #f8d7da;
+  --bs-table-active-bg: #4e272b;
+  --bs-table-active-color: #fff;
+  --bs-table-hover-bg: #492428;
+  --bs-table-hover-color: #fff;
+  color: var(--bs-table-color);
+  border-color: var(--bs-table-border-color);
+}
+
+.table-light {
+  --bs-table-color: #f0f0f0;
+  --bs-table-bg: #2d2d30;
+  --bs-table-border-color: #444;
+  --bs-table-striped-bg: #323236;
+  --bs-table-striped-color: #f0f0f0;
+  --bs-table-active-bg: #3a3a3e;
+  --bs-table-active-color: #fff;
+  --bs-table-hover-bg: #363639;
+  --bs-table-hover-color: #fff;
+  color: var(--bs-table-color);
+  border-color: var(--bs-table-border-color);
+}
+
+.table-dark {
+  --bs-table-color: #fff;
+  --bs-table-bg: #111;
+  --bs-table-border-color: #3a3a3a;
+  --bs-table-striped-bg: #171717;
+  --bs-table-striped-color: #fff;
+  --bs-table-active-bg: #1d1d1d;
+  --bs-table-active-color: #fff;
+  --bs-table-hover-bg: #1a1a1a;
+  --bs-table-hover-color: #fff;
+  color: var(--bs-table-color);
+  border-color: var(--bs-table-border-color);
+}
+
+// Buttons
+.btn {
+  color: $dark-text;
+  background-color: #333;
+  border-color: #555;
+  text-shadow: none;
+}
+
+.btn:hover,
+.btn:focus {
+  color: #fff;
+  background-color: #3c3c3c;
+  border-color: #666;
+}
+
+.btn-primary,
+.btn-secondary {
+  --bs-btn-color: #e6e6e6;
+  --bs-btn-bg: #333;
+  --bs-btn-border-color: #555;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #3c3c3c;
+  --bs-btn-hover-border-color: #666;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #2a6b8f;
+  --bs-btn-active-border-color: #2a6b8f;
+  --bs-btn-disabled-color: #999;
+  --bs-btn-disabled-bg: #2a2a2a;
+  --bs-btn-disabled-border-color: #444;
+  border-color: #555;
+  text-shadow: none;
+  background-image: none;
+  background-color: #333;
+  color: #e6e6e6;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+  background-image: none;
+  background-color: #3c3c3c;
+  color: #fff;
+}
+
+.btn-outline-primary,
+.btn-outline-secondary {
+  --bs-btn-color: #9ecbff;
+  --bs-btn-border-color: #555;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #2a6b8f;
+  --bs-btn-hover-border-color: #2a6b8f;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #2a6b8f;
+  --bs-btn-active-border-color: #2a6b8f;
+  --bs-btn-disabled-color: #777;
+  --bs-btn-disabled-border-color: #444;
+  color: #9ecbff;
+  border-color: #555;
+}
+
+.btn-outline-light {
+  --bs-btn-color: #e9ecef;
+  --bs-btn-border-color: #6c757d;
+  --bs-btn-hover-color: #1e1e1e;
+  --bs-btn-hover-bg: #e9ecef;
+  --bs-btn-hover-border-color: #e9ecef;
+}
+
+.btn-light {
+  --bs-btn-color: #f0f0f0;
+  --bs-btn-bg: #343a40;
+  --bs-btn-border-color: #444;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #3f454b;
+  --bs-btn-hover-border-color: #555;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #444;
+  --bs-btn-active-border-color: #555;
+  --bs-btn-disabled-color: #999;
+  --bs-btn-disabled-bg: #2a2a2a;
+  --bs-btn-disabled-border-color: #444;
+}
+
+.btn-link {
+  color: $dark-link;
+}
+
+.btn-link:hover {
+  color: $dark-link-hover;
+}
+
+.btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+// Dropdowns
+.dropdown-menu {
+  --bs-dropdown-color: #{$dark-text};
+  --bs-dropdown-bg: #{$dark-panel};
+  --bs-dropdown-border-color: #{$dark-border};
+  --bs-dropdown-divider-bg: #{$dark-border};
+  --bs-dropdown-link-color: #{$dark-text};
+  --bs-dropdown-link-hover-color: #fff;
+  --bs-dropdown-link-hover-bg: #{$dark-elevated};
+  --bs-dropdown-link-active-color: #fff;
+  --bs-dropdown-link-active-bg: #2a6b8f;
+  --bs-dropdown-link-disabled-color: #777;
+  --bs-dropdown-header-color: #{$dark-text-muted};
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.5);
+}
+
+// Navs
+.nav-pills .nav-link {
+  background: #2a2a2a;
+  color: $dark-link;
+  border-color: $dark-border;
+}
+
+.nav-pills .nav-link:hover {
+  background-color: #333;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+  background-color: #2a6b8f;
+  color: #fff;
+}
+
+.nav-tabs {
+  --bs-nav-tabs-border-color: #555;
+  --bs-nav-tabs-link-hover-border-color: #3c3c3c #3c3c3c #555;
+  --bs-nav-tabs-link-active-color: #fff;
+  --bs-nav-tabs-link-active-bg: #{$dark-bg};
+  --bs-nav-tabs-link-active-border-color: #555 #555 #{$dark-bg};
+}
+
+.nav-tabs .nav-link {
+  background-color: #2a2a2a;
+  color: #c0c0c0;
+  border-color: #3c3c3c #3c3c3c #555;
+}
+
+.nav-tabs .nav-link:hover,
+.nav-tabs .nav-link:focus {
+  background-color: #333;
+  color: #fff;
+}
+
+.nav-tabs .nav-link.active,
+.nav-tabs .nav-item.show .nav-link {
+  background-color: $dark-bg;
+  color: #fff;
+}
+
+// Navbar
+.navbar.bg-light {
+  background: $dark-panel;
+}
+
+.navbar-light .navbar-nav .nav-link,
+.navbar-nav .nav-link {
+  color: $dark-link;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:hover {
+  color: $dark-link-hover;
+}
+
+.navbar-nav .nav-item {
+  background: $dark-panel;
+  border-right-color: #333;
+  border-left-color: $dark-border;
+  border-bottom-color: $dark-border;
+}
+
+.navbar-nav .nav-item:hover {
+  background: $dark-hover;
+}
+
+.navbar-nav .nav-item.active {
+  background: $dark-bg;
+  border-bottom-color: transparent;
+}
+
+// Breadcrumbs
+.breadcrumb {
+  --bs-breadcrumb-divider-color: #888;
+  --bs-breadcrumb-item-active-color: #aaa;
+  background-color: transparent;
+}
+
+.breadcrumb-navbar {
+  color: $dark-text;
+  background-color: #2f2f2f;
+  text-shadow: none;
+}
+
+.breadcrumb-navbar .breadcrumb-item a {
+  color: #9ecbff;
+}
+
+.breadcrumb-navbar .breadcrumb-comment {
+  color: #bbb;
+}
+
+// Pagination
+.pagination {
+  --bs-pagination-color: #{$dark-link};
+  --bs-pagination-bg: #2a2a2a;
+  --bs-pagination-border-color: #555;
+  --bs-pagination-hover-color: #fff;
+  --bs-pagination-hover-bg: #{$dark-elevated};
+  --bs-pagination-hover-border-color: #666;
+  --bs-pagination-focus-color: #fff;
+  --bs-pagination-focus-bg: #{$dark-elevated};
+  --bs-pagination-active-color: #fff;
+  --bs-pagination-active-bg: #2a6b8f;
+  --bs-pagination-active-border-color: #2a6b8f;
+  --bs-pagination-disabled-color: #777;
+  --bs-pagination-disabled-bg: #252526;
+  --bs-pagination-disabled-border-color: #444;
+}
+
+.page-link {
+  background-image: none;
+  background-color: #2a2a2a;
+  color: $dark-link;
+}
+
+.page-item.active .page-link {
+  background-image: none;
+  background-color: #2a6b8f;
+  color: #fff;
+}
+
+.page-item.disabled .page-link {
+  background-image: none;
+  color: #777;
+}
+
+// Cards
+.card {
+  --bs-card-border-color: #444;
+  --bs-card-cap-bg: #{$dark-header};
+  --bs-card-bg: #2a2a2a;
+  color: $dark-text;
+  background-color: #2a2a2a;
+}
+
+.card,
+.card-footer {
+  text-shadow: none;
+  box-shadow: none;
+}
+
+.card-header {
+  color: #f0f0f0;
+  background-color: $dark-header;
+  border-color: #444;
+  box-shadow: none;
+}
+
+.card-footer {
+  color: $dark-text;
+  background-color: $dark-elevated;
+}
+
+#maincontainer .card {
+  background-color: $dark-panel;
+  border-color: #444;
+  box-shadow: none;
+}
+
+#maincontainer .card-header {
+  color: #f0f0f0;
+  background-color: $dark-header;
+  text-shadow: none;
+  box-shadow: none;
+}
+
+// Alerts
+.alert {
+  box-shadow: none;
+  color: $dark-text;
+}
+
+.alert-primary {
+  color: #cfe2ff;
+  background-color: #1c2b3a;
+  border-color: #2e4a62;
+}
+
+.alert-secondary {
+  color: #e2e3e5;
+  background-color: #2b2c2f;
+  border-color: #3f4145;
+}
+
+.alert-success {
+  color: #d1e7dd;
+  background-color: #1a3324;
+  border-color: #2e5c3f;
+}
+
+.alert-info {
+  color: #cff4fc;
+  background-color: #12333a;
+  border-color: #1f5c69;
+}
+
+.alert-warning {
+  color: #fff3cd;
+  background-color: #3a2f10;
+  border-color: #665a1e;
+}
+
+.alert-danger {
+  color: #f8d7da;
+  background-color: #3a1c1f;
+  border-color: #6b3339;
+}
+
+.alert-light {
+  color: #f0f0f0;
+  background-color: #2d2d30;
+  border-color: #444;
+}
+
+.alert-dark {
+  color: #e0e0e0;
+  background-color: #111;
+  border-color: #333;
+}
+
+// Accordion
+.accordion {
+  --bs-accordion-color: #{$dark-text};
+  --bs-accordion-bg: #{$dark-panel};
+  --bs-accordion-border-color: #{$dark-border};
+  --bs-accordion-btn-color: #{$dark-text};
+  --bs-accordion-btn-bg: #{$dark-panel};
+  --bs-accordion-active-color: #9ecbff;
+  --bs-accordion-active-bg: #2a2a2a;
+}
+
+.accordion-button:not(.collapsed) {
+  color: #9ecbff;
+  background-color: #2a2a2a;
+}
+
+// List group
+.list-group {
+  --bs-list-group-color: #{$dark-text};
+  --bs-list-group-bg: transparent;
+  --bs-list-group-border-color: #{$dark-border};
+  --bs-list-group-action-color: #{$dark-text-muted};
+  --bs-list-group-action-hover-color: #fff;
+  --bs-list-group-action-hover-bg: #{$dark-elevated};
+  --bs-list-group-action-active-color: #fff;
+  --bs-list-group-action-active-bg: #{$dark-elevated};
+  --bs-list-group-disabled-color: #777;
+  --bs-list-group-active-color: #fff;
+  --bs-list-group-active-bg: #2a6b8f;
+  --bs-list-group-active-border-color: #2a6b8f;
+}
+
+// Forms
+input,
+select,
+textarea,
+.form-control,
+.form-select {
+  color: $dark-text;
+  background-color: $dark-input;
+  border-color: #444;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+.form-control:focus,
+.form-select:focus {
+  color: #fff;
+  background-color: $dark-input;
+  border-color: #4a90d9;
+  box-shadow: 0 0 0 0.2rem rgba(74, 144, 217, 0.25);
+}
+
+input::placeholder,
+textarea::placeholder,
+.form-control::placeholder {
+  color: #777;
+}
+
+select option {
+  color: $dark-text;
+  background-color: $dark-input;
+}
+
+input[type="file"] {
+  color: $dark-text;
+}
+
+.form-select {
+  --bs-form-select-bg-img: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23d4d4d4' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+}
+
+.form-check-input {
+  --bs-form-check-bg: #{$dark-input};
+  background-color: $dark-input;
+  border-color: #555;
+}
+
+.form-check-input:checked {
+  background-color: #4a90d9;
+  border-color: #4a90d9;
+}
+
+.input-group-text {
+  color: $dark-text;
+  background-color: $dark-elevated;
+  border-color: #444;
+}
+
+input[type="text"].invalid_value,
+input[type="password"].invalid_value,
+input[type="number"].invalid_value,
+input[type="date"].invalid_value {
+  background: #5a1f1f;
+  color: #ffb3b3;
+}
+
+select.invalid_value,
+.invalid_value {
+  background: #5a1f1f;
+}
+
+#sqlquery {
+  color: $dark-text;
+  background-color: $dark-input;
+  border-color: #444;
+}
+
+textarea#sql_query_edit,
+textarea#partitiondefinition {
+  color: $dark-text;
+  background-color: $dark-input;
+}
+
+// Modals
+.modal-content {
+  color: $dark-text;
+  background-color: $dark-panel;
+  border-color: #444;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.5);
+}
+
+.modal-header {
+  color: #f0f0f0;
+  background-color: $dark-header;
+  background-image: none;
+  border-bottom-color: #444;
+}
+
+.modal-footer {
+  background-color: #2a2a2a;
+  border-top-color: #444;
+}
+
+.modal-body {
+  color: $dark-text;
+}
+
+// Navigation panel
+#pma_navigation {
+  background: linear-gradient(to right, $dark-panel, $dark-bg);
+  color: $dark-text;
+}
+
+#pma_navigation_tree {
+  color: #c8c8c8;
+}
+
+#pma_navigation_tree a {
+  color: #cfcfcf;
+}
+
+#pma_navigation_tree li.activePointer,
+#pma_navigation_tree li.selected {
+  color: #fff;
+  background-color: #37373d;
+}
+
+#pma_navigation_tree div.block i,
+#pma_navigation_tree div.block b,
+#pma_navigation_tree .list_container,
+li.fast_filter {
+  border-color: #555;
+}
+
+#pma_navigation_tree .last > .list_container {
+  border-left-color: transparent;
+}
+
+li.fast_filter input {
+  color: $dark-text;
+  background-color: $dark-input;
+  border-color: #444;
+}
+
+li.fast_filter .searchClauseClear {
+  color: #ff8a8a;
+}
+
+#pma_navigation_db_select select {
+  color: $dark-text;
+  background: $dark-input;
+  border-color: #444;
+}
+
+#pma_navigation_resizer {
+  background-color: #444;
+}
+
+#pma_navigation_collapser {
+  color: #ccc;
+  background: #333;
+  border-color: #555;
+  text-shadow: none;
+}
+
+.pma_quick_warp .drop_list ul {
+  background: $dark-panel;
+  border-color: #444;
+  box-shadow: 0 0 5px #000;
+}
+
+.pma_quick_warp .drop_list li:hover {
+  background: $dark-hover;
+}
+
+.pma_quick_warp .drop_button {
+  color: $dark-text;
+  background: #2a2a2a;
+  border-color: #444;
+}
+
+.pma_quick_warp .drop_list:hover .drop_button {
+  background: #333;
+}
+
+// Browse navigation bar
+.navigation {
+  color: $dark-text;
+  background: linear-gradient(#333, #252526);
+}
+
+.navigation input[type="submit"] {
+  color: $dark-text;
+}
+
+.navigation input[type="submit"]:hover,
+.navigation input.edit_mode_active {
+  color: #fff;
+  text-shadow: none;
+  background: linear-gradient(#4a4a4a, #333);
+}
+
+.navigation .btn-link {
+  color: $dark-text;
+}
+
+.navigation .btn-link:hover {
+  color: #fff;
+  background-image: linear-gradient(#4a4a4a, #333);
+}
+
+.navigation_separator {
+  color: #888;
+  text-shadow: none;
+}
+
+// Console
+#pma_console {
+  color: $dark-text;
+}
+
+#pma_console .toolbar {
+  background: #2d2d2d;
+  border-top-color: #444;
+}
+
+#pma_console .toolbar .button:hover,
+#pma_console .toolbar .button.active,
+#pma_console .switch_button:hover,
+#pma_console .message span.action:hover {
+  background: #3a3a3a;
+}
+
+#pma_console .content {
+  color: $dark-text;
+  background: $dark-bg;
+  border-top-color: #444;
+}
+
+#pma_console .message {
+  border-bottom-color: #333;
+}
+
+#pma_console .message .text {
+  background: $dark-panel;
+}
+
+#pma_console .message .action_content {
+  background: #2d2d2d;
+  border-color: #444;
+}
+
+#pma_console .message .bookmark_label {
+  color: #fff;
+  background: #2d5a8c;
+}
+
+#pma_console .message .bookmark_label.shared {
+  background: #2f6b3f;
+}
+
+#pma_console .mid_layer {
+  background: #333;
+}
+
+#pma_console .card {
+  background: $dark-panel;
+  border-left-color: #444;
+}
+
+#pma_console .card.show {
+  box-shadow: -2px 1px 4px -1px #000;
+}
+
+#pma_console .query_input textarea {
+  color: $dark-text;
+  background: $dark-input;
+  border: 1px solid #444;
+}
+
+// CodeMirror
+.CodeMirror {
+  color: $dark-text;
+  background: $dark-bg;
+}
+
+.CodeMirror-gutters {
+  background: $dark-panel;
+  border-right-color: #333;
+}
+
+.CodeMirror-linenumber {
+  color: #777;
+}
+
+.CodeMirror-cursor {
+  border-left-color: #fff;
+}
+
+.CodeMirror-selected {
+  background: #264f78 !important;
+}
+
+.CodeMirror-activeline-background {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+span.cm-keyword,
+span.cm-statement-verb {
+  color: #c586c0;
+}
+
+span.cm-variable {
+  color: #9cdcfe;
+}
+
+span.cm-comment {
+  color: #6a9955;
+}
+
+span.cm-mysql-string {
+  color: #ce9178;
+}
+
+span.cm-operator {
+  color: $dark-text;
+}
+
+span.cm-mysql-word {
+  color: $dark-text;
+}
+
+span.cm-builtin {
+  color: #569cd6;
+}
+
+span.cm-variable-2 {
+  color: #4ec9b0;
+}
+
+span.cm-variable-3 {
+  color: #dcdcaa;
+}
+
+span.cm-separator {
+  color: $dark-text;
+}
+
+span.cm-number {
+  color: #b5cea8;
+}
+
+.autocomplete-column-hint {
+  color: #999;
+}
+
+.CodeMirror-hints {
+  color: $dark-text;
+  background: $dark-panel;
+  border-color: #444;
+}
+
+.CodeMirror-hint-active {
+  color: #fff;
+  background: #2a6b8f;
+}
+
+// jQuery UI date pickers and dialogs
+body .ui-widget {
+  color: $dark-text;
+}
+
+.ui-widget-content {
+  color: $dark-text;
+  background: $dark-panel;
+  border-color: #444;
+}
+
+.ui-widget-header {
+  color: #f0f0f0;
+  background: $dark-header;
+  border-color: #444;
+}
+
+.ui-state-default,
+.ui-widget-content .ui-state-default {
+  color: $dark-text;
+  background: $dark-elevated;
+  border-color: #444;
+}
+
+.ui-state-hover,
+.ui-state-focus,
+.ui-widget-content .ui-state-hover,
+.ui-widget-content .ui-state-focus {
+  color: #fff;
+  background: $dark-hover;
+  border-color: #555;
+}
+
+.ui-state-active,
+.ui-widget-content .ui-state-active {
+  color: #fff;
+  background: #2a6b8f;
+  border-color: #2a6b8f;
+}
+
+// jqPlot
+.jqplot-target {
+  color: $dark-text;
+}
+
+table.jqplot-table-legend,
+table.jqplot-cursor-legend {
+  background-color: rgba(37, 37, 38, 0.85);
+  border-color: #444;
+}
+
+.jqplot-cursor-tooltip,
+.jqplot-highlighter-tooltip,
+.jqplot-canvasOverlay-tooltip {
+  color: $dark-text;
+  background: rgba(45, 45, 48, 0.9);
+  border-color: #444;
+}
+
+.jqplot-meterGauge-tick,
+.jqplot-meterGauge-label {
+  color: #999;
+}
+
+// Designer
+#canvas,
+#osn_tab,
+.designer_tab {
+  color: $dark-text;
+  background-color: $dark-bg;
+  border-color: #444;
+}
+
+.designer_tab .header,
+.select_all,
+.small_tab_pref {
+  background: linear-gradient(#2d4a5e, #233a4a);
+}
+
+.input_tab {
+  color: #fff;
+  background-color: #2d4a5e;
+}
+
+.tab_field,
+.tab_field_3 {
+  color: $dark-text;
+  background: $dark-panel;
+}
+
+.tab_field:hover,
+.tab_field_3:hover {
+  color: #fff;
+  background-color: #2f4f3f;
+}
+
+.tab_zag_2 {
+  background: linear-gradient(#5a4a00, #4a3e00);
+}
+
+.designer_header,
+#layer_menu,
+#name-panel,
+.side-menu {
+  color: $dark-text;
+  background-color: $dark-panel;
+  border-color: #444;
+}
+
+.toggle_container .block,
+.history_table {
+  background-color: $dark-elevated;
+}
+
+.history_table:hover {
+  background-color: $dark-hover;
+}
+
+.designer_Tabs {
+  color: #9ecbff;
+  background: linear-gradient(#333, #2a2a2a);
+  border-color: #444;
+}
+
+.designer_Tabs:hover {
+  color: #fff;
+  background: #2f4f3f;
+  border-color: #555;
+}
+
+.butt {
+  color: $dark-text;
+  background-color: #333;
+  border-color: #555;
+}
+
+.L_butt2_1:hover {
+  color: #fff;
+  background: #2f4f3f;
+}
+
+#designer_hint {
+  color: #fff;
+  background-color: #2f4f3f;
+  border-color: #3a8f50;
+}
+
+// Misc
+#full_name_layer {
+  color: $dark-text;
+  background: $dark-elevated;
+  border-color: #555;
+}
+
+#placeholder {
+  border-color: #444;
+}
+
+#placeholder div.button {
+  color: #bbb;
+  background-color: #333;
+}
+
+#tooltip_editor {
+  color: $dark-text;
+  background-color: $dark-elevated;
+}
+
+#table_name_col_no {
+  background: $dark-panel;
+}
+
+#selflink {
+  border-top-color: #444;
+}
+
+.cList {
+  background: $dark-panel;
+  border-color: #555;
+  box-shadow: 0 0.2em 0.5em #000;
+}
+
+.cList .lDiv div:hover,
+.showAllColBtn:hover {
+  background: $dark-hover;
+}
+
+.showAllColBtn {
+  border-color: #555;
+}
+
+.cEdit input[type="text"],
+.cEdit .edit_area,
+.cEdit .edit_box {
+  color: $dark-text;
+  background: $dark-input;
+  border-color: #444;
+}
+
+.cEdit .cell_edit_hint {
+  color: #999;
+}
+
+.cEdit .goto_link {
+  color: $dark-text;
+  background: $dark-elevated;
+}
+
+.cEdit .edit_box_posting,
+.cEdit .edit_area_loading,
+.saving_edited_data {
+  background-color: $dark-input;
+}
+
+.coldrop:hover,
+.coldrop-hover {
+  background-color: #555;
+}
+
+.toggleButton {
+  border-color: #555;
+}
+
+.modal-copy input {
+  color: $dark-text;
+  background: $dark-input;
+}
+
+#selection_box {
+  background-color: #3a6c7e;
+}
+
+.ajax_notification {
+  color: #ffe9a3;
+  background-color: #4a3e00;
+  border-color: #b58900;
+  box-shadow: 0 5px 30px #000;
+}
+
+.pma_sql_import_status,
+.pma_drop_result {
+  color: $dark-text;
+  background: $dark-panel;
+  border-color: #444;
+  box-shadow: 0 0 15px #000;
+}
+
+.pma_sql_import_status h2,
+.pma_drop_result h2 {
+  color: #e6e6e6;
+  background-color: $dark-header;
+  text-shadow: none;
+  box-shadow: none;
+}
+
+.pma_sql_import_status div li {
+  color: #e6a6a6;
+  background: #1f1f1f;
+  border-bottom-color: #333;
+}
+
+.dependencies_box {
+  background-color: $dark-panel;
+  border-color: #555;
+}
+
+.pma_drop_file_status {
+  color: $dark-link;
+}
+
+.config-form fieldset p {
+  background: $dark-panel;
+}
+
+.config-form fieldset .errors {
+  color: #f0a6a6;
+  background: #3a1c1f;
+}
+
+.config-form fieldset .inline_errors {
+  color: #ff8a8a;
+}
+
+.config-form fieldset th small {
+  color: #aaa;
+}
+
+.config-form fieldset .disabled-notice {
+  color: #ff8a8a;
+}
+
+.config-form .custom,
+.config-form span.checkbox.custom {
+  color: #ffe9a3;
+  background: #4a3e00;
+  border-color: #665a1e;
+}
+
+.config-form input[type="text"],
+.config-form input[type="password"],
+.config-form input[type="number"],
+.config-form select,
+.config-form textarea {
+  color: $dark-text;
+  background: $dark-input;
+  border-color: #444;
+}
+
+.config-form input[type="text"]:focus,
+.config-form input[type="password"]:focus,
+.config-form input[type="number"]:focus,
+.config-form select:focus,
+.config-form textarea:focus {
+  color: #fff;
+  background: $dark-input;
+  border-color: #4a90d9;
+}
+
+.config-form .field-comment-mark {
+  color: #9cdcfe;
+}
+
+.config-form .field-comment-warning {
+  color: #ff8a8a;
+}
+
+fieldset .disabled-field th,
+fieldset .disabled-field th small,
+fieldset .disabled-field td {
+  color: #888;
+  background-color: #2a2a2a;
+}
+
+fieldset .group-header th {
+  background: $dark-elevated;
+}
+
+#body_browse_foreigners {
+  background: $dark-panel;
+}
+
+#bodythemes img {
+  border-color: #000;
+}
+
+.result_query div.sqlOuter,
+#PMA_slidingMessage code.sql,
+div.sqlvalidate {
+  background: $dark-elevated;
+}
+
+div.upload_progress_bar_outer {
+  color: $dark-text;
+  border-color: #555;
+}
+
+div.upload_progress_bar_inner {
+  color: #1e1e1e;
+  background-color: #b58900;
+}
+
+// Tooltip (designer) is already dark, keep it readable
+.tooltip {
+  background: #000 !important;
+  border-color: #444 !important;
+}
+
+// Form elements with type selectors need matching specificity
+input[type="text"],
+input[type="password"],
+input[type="number"],
+input[type="date"] {
+  color: $dark-text;
+  background-color: $dark-input;
+  border-color: #444;
+}
+
+input[type="text"]:hover,
+input[type="text"]:focus,
+input[type="password"]:hover,
+input[type="password"]:focus,
+input[type="number"]:hover,
+input[type="number"]:focus,
+input[type="date"]:hover,
+input[type="date"]:focus {
+  color: #fff;
+  background-color: $dark-input;
+  border-color: #4a90d9;
+}
+
+input[type="text"][disabled],
+input[type="password"][disabled],
+input[type="number"][disabled],
+input[type="date"][disabled],
+input[type="text"][disabled]:hover,
+input[type="password"][disabled]:hover,
+input[type="number"][disabled]:hover,
+input[type="date"][disabled]:hover,
+select[disabled],
+select[disabled]:hover {
+  color: #777;
+  background-color: #2a2a2a;
+  border-color: #3a3a3a;
+}
+
+textarea#sqlquery {
+  color: $dark-text;
+  background-color: $dark-input;
+  border-color: #444;
+}
+
+.form-range::-webkit-slider-thumb {
+  background-color: #4a90d9;
+  border-color: #4a90d9;
+}
+
+.form-range::-webkit-slider-thumb:active {
+  background-color: #357ab8;
+  border-color: #357ab8;
+}
+
+.form-range::-moz-range-thumb {
+  background-color: #4a90d9;
+  border-color: #4a90d9;
+}
+
+.form-range::-moz-range-thumb:active {
+  background-color: #357ab8;
+  border-color: #357ab8;
+}
+
+.form-check-input[type="checkbox"]:indeterminate {
+  background-color: #4a90d9;
+  border-color: #4a90d9;
+  --bs-form-check-bg-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M6 10h8'/%3e%3c/svg%3e");
+}
+
+// Fieldsets and legacy phpMyAdmin blocks
+.pma-fieldset {
+  color: $dark-text;
+  background: $dark-panel;
+  border-color: #444;
+  text-shadow: none;
+  box-shadow: none;
+}
+
+.pma-fieldset .pma-fieldset {
+  background: $dark-elevated;
+  border-color: #444;
+}
+
+.pma-fieldset legend {
+  color: #f0f0f0;
+  background-color: $dark-header;
+  border-color: #444;
+  box-shadow: none;
+}
+
+.tblHeaders {
+  color: #e6e6e6;
+  background: $dark-header;
+}
+
+div.tools,
+.tblFooters {
+  color: $dark-text;
+  background: $dark-elevated;
+}
+
+.tblHeaders a:link,
+.tblHeaders a:active,
+.tblHeaders a:visited,
+div.tools a:link,
+div.tools a:visited,
+div.tools a:active,
+.tblFooters a:link,
+.tblFooters a:active,
+.tblFooters a:visited {
+  color: $dark-link;
+}
+
+.tblHeaders a:hover,
+div.tools a:hover,
+.tblFooters a:hover {
+  color: $dark-link-hover;
+}
+
+#TooltipContainer {
+  color: #e6e6e6;
+  background-color: $dark-elevated;
+  border-color: #555;
+}
+
+.pdflayout {
+  background-color: $dark-panel;
+  border-color: #555;
+}
+
+.pdflayout_table {
+  color: $dark-text;
+  background: $dark-elevated;
+  border-color: #555;
+}
+
+div.container.modal_form {
+  background: $dark-panel;
+}
+
+div#modalOverlay {
+  background: #000;
+  opacity: 0.65;
+}
+
+.popupContent {
+  color: $dark-text;
+  background-color: $dark-panel;
+  border-color: #444;
+  box-shadow: 2px 2px 3px #000;
+}
+
+div#chartVariableSettings {
+  background-color: $dark-elevated;
+  border-color: #444;
+}
+
+table#chartGrid div.monitorChart {
+  background: $dark-panel;
+}
+
+#gis_data_editor {
+  background: $dark-panel;
+}
+
+#move_columns_dialog li {
+  color: #e6e6e6;
+  background: $dark-header;
+  border-color: #444;
+}
+
+.commented_column {
+  border-bottom-color: #888;
+}
+
+.designer_header {
+  background-image: none;
+}
+
+a.M_butt_Selected_down_IE,
+a.M_butt_Selected_down {
+  color: #fff;
+  background-color: #2f4f3f;
+  border-color: #555;
+}
+
+a.M_butt_Selected_down_IE:hover,
+a.M_butt_Selected_down:hover,
+a.M_butt:hover {
+  color: #fff;
+  background-color: $dark-hover;
+  border-color: #666;
+}
+
+a.trigger:hover {
+  color: #fff;
+  background-color: #4a3e00;
+  border-color: #666;
+}
+
+a.active.trigger:hover {
+  background-color: #4a3e00;
+}
+
+.small_tab:hover,
+.small_tab_pref:hover {
+  background-color: #2a6b8f;
+}
+
+// Print: always use a light, readable layout
+@media print {
+  html,
+  body,
+  #page_content,
+  .container,
+  table,
+  th,
+  td,
+  .table,
+  .table th,
+  .table td,
+  .card,
+  .card-header,
+  .card-footer,
+  .tblHeaders,
+  .tblFooters,
+  div.tools {
+    color: #000 !important;
+    background: #fff !important;
+    background-image: none !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+  }
+
+  .table {
+    --bs-table-color: #000;
+    --bs-table-bg: #fff;
+    --bs-table-border-color: #000;
+    --bs-table-striped-color: #000;
+    --bs-table-striped-bg: #f2f2f2;
+    --bs-table-hover-color: #000;
+    --bs-table-hover-bg: #eee;
+  }
+
+  a {
+    color: #000 !important;
+  }
+}

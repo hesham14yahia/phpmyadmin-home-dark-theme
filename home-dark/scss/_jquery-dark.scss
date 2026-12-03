@@ -1,0 +1,254 @@
+// Dark overrides for the bundled jQuery UI theme
+.ui-widget {
+  color: #d4d4d4;
+}
+
+.ui-widget-content {
+  color: #d4d4d4;
+  background: #252526;
+  border-color: #444;
+}
+
+.ui-widget-content a {
+  color: #6cb6ff;
+}
+
+.ui-widget-header {
+  color: #f0f0f0;
+  background: #333;
+  border-color: #444;
+}
+
+.ui-widget-header a {
+  color: #e6e6e6;
+}
+
+.ui-state-default,
+.ui-widget-content .ui-state-default,
+.ui-widget-header .ui-state-default,
+.ui-button,
+html .ui-button.ui-state-disabled:hover,
+html .ui-button.ui-state-disabled:active {
+  color: #d4d4d4;
+  background: #2d2d30;
+  border-color: #444;
+}
+
+.ui-state-default a,
+.ui-state-default a:link,
+.ui-state-default a:visited,
+a.ui-button,
+a:link.ui-button,
+a:visited.ui-button,
+.ui-button {
+  color: #d4d4d4;
+}
+
+.ui-state-hover,
+.ui-widget-content .ui-state-hover,
+.ui-widget-header .ui-state-hover,
+.ui-state-focus,
+.ui-widget-content .ui-state-focus,
+.ui-widget-header .ui-state-focus,
+.ui-button:hover,
+.ui-button:focus {
+  color: #fff;
+  background: #2f3a45;
+  border-color: #555;
+}
+
+.ui-state-hover a,
+.ui-state-hover a:hover,
+.ui-state-hover a:link,
+.ui-state-hover a:visited,
+.ui-state-focus a,
+.ui-state-focus a:hover,
+.ui-state-focus a:link,
+.ui-state-focus a:visited,
+a.ui-button:hover,
+a.ui-button:focus {
+  color: #fff;
+}
+
+.ui-state-active,
+.ui-widget-content .ui-state-active,
+.ui-widget-header .ui-state-active,
+a.ui-button:active,
+.ui-button:active,
+.ui-button.ui-state-active:hover {
+  color: #fff;
+  background: #2a6b8f;
+  border-color: #2a6b8f;
+}
+
+.ui-state-active a,
+.ui-state-active a:link,
+.ui-state-active a:visited {
+  color: #fff;
+}
+
+.ui-state-highlight,
+.ui-widget-content .ui-state-highlight,
+.ui-widget-header .ui-state-highlight {
+  color: #fff3cd;
+  background: #3a2f10;
+  border-color: #665a1e;
+}
+
+.ui-state-highlight a,
+.ui-widget-content .ui-state-highlight a,
+.ui-widget-header .ui-state-highlight a {
+  color: #ffda6a;
+}
+
+.ui-state-error,
+.ui-widget-content .ui-state-error,
+.ui-widget-header .ui-state-error {
+  color: #f8d7da;
+  background: #3a1c1f;
+  border-color: #6b3339;
+}
+
+.ui-state-error a,
+.ui-widget-content .ui-state-error a,
+.ui-widget-header .ui-state-error a {
+  color: #ea868f;
+}
+
+.ui-state-disabled,
+.ui-widget-content .ui-state-disabled,
+.ui-widget-header .ui-state-disabled {
+  opacity: 0.45;
+}
+
+.ui-icon {
+  filter: invert(0.85);
+}
+
+.ui-widget-overlay {
+  background: #000;
+  opacity: 0.6;
+}
+
+.ui-widget-shadow {
+  box-shadow: -8px -8px 8px #000;
+}
+
+.ui-dialog {
+  color: #d4d4d4;
+  background: #252526;
+  border-color: #444;
+  box-shadow: 0 5px 20px #000;
+}
+
+.ui-dialog .ui-dialog-titlebar {
+  color: #f0f0f0;
+  background: #333;
+  border-color: #444;
+}
+
+.ui-dialog .ui-dialog-content {
+  color: #d4d4d4;
+  background: none;
+}
+
+.ui-dialog .ui-dialog-buttonpane {
+  background: #252526;
+  border-top-color: #444;
+}
+
+.ui-menu {
+  color: #d4d4d4;
+  background: #252526;
+  border-color: #444;
+}
+
+.ui-menu .ui-menu-item-wrapper.ui-state-active {
+  color: #fff;
+  background: #2a6b8f;
+  border-color: #2a6b8f;
+}
+
+.ui-datepicker {
+  color: #d4d4d4;
+  background: #252526;
+  border-color: #444;
+}
+
+.ui-datepicker .ui-datepicker-header {
+  color: #f0f0f0;
+  background: #333;
+  border-color: #444;
+}
+
+.ui-datepicker td span,
+.ui-datepicker td a {
+  color: #d4d4d4;
+}
+
+.ui-datepicker .ui-state-hover {
+  color: #fff;
+  background: #2f3a45;
+}
+
+.ui-slider {
+  background: #2d2d30;
+  border-color: #444;
+}
+
+.ui-slider .ui-slider-range {
+  background: #2a6b8f;
+}
+
+.ui-progressbar {
+  background: #2d2d30;
+  border-color: #444;
+}
+
+.ui-progressbar .ui-progressbar-value {
+  background: #2a6b8f;
+  border-color: #2a6b8f;
+}
+
+.ui-tabs .ui-tabs-nav {
+  background: #252526;
+  border-color: #444;
+}
+
+.ui-tabs .ui-tabs-panel {
+  background: #252526;
+}
+
+.ui-accordion .ui-accordion-header {
+  color: #d4d4d4;
+  background: #2d2d30;
+  border-color: #444;
+}
+
+.ui-accordion .ui-accordion-content {
+  background: #252526;
+  border-color: #444;
+}
+
+.ui-autocomplete {
+  color: #d4d4d4;
+  background: #252526;
+  border-color: #444;
+}
+
+.ui-tooltip {
+  color: #d4d4d4;
+  background: #2d2d30;
+  border-color: #444;
+  box-shadow: 0 2px 8px #000;
+}
+
+.ui-selectmenu-menu .ui-menu {
+  background: #252526;
+}
+
+.ui-controlgroup .ui-controlgroup-label {
+  color: #d4d4d4;
+  background: #2d2d30;
+  border-color: #444;
+}
